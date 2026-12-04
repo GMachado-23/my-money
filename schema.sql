@@ -14,6 +14,11 @@ create table if not exists public.docs (
 
 alter table public.docs enable row level security;
 
+-- Signed-in users may use the table (the policies below still limit them to their own rows).
+-- Signed-out visitors get nothing.
+grant select, insert, update, delete on public.docs to authenticated;
+revoke all on public.docs from anon;
+
 drop policy if exists "own rows: read"   on public.docs;
 drop policy if exists "own rows: insert" on public.docs;
 drop policy if exists "own rows: update" on public.docs;
