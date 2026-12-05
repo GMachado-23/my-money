@@ -1,4 +1,4 @@
-# My Money — phone app setup (≈20 minutes, free)
+# Stash — phone app setup (≈20 minutes, free)
 
 The app is a web app you install on your phone's home screen (full-screen, its own icon).
 Your data lives in a free Supabase database, protected by your login.
@@ -42,7 +42,7 @@ Notes:
 - **iPhone (Safari):** open the link → **Share** button → **Add to Home Screen**.
 - **Android (Chrome):** open the link → **⋮ menu** → **Install app** / **Add to Home screen**.
 
-Open it from the new icon → **Create account** (your email + a password) → then **Sign in**.
+Open **Stash** from the new icon → **Create account** (your email + a password) → then **Sign in**.
 Start in **Accounts**: add your accounts with today's balances, then your fixed expenses.
 
 ## Good to know
